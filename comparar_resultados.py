@@ -217,6 +217,12 @@ codigo_latex = (
 Path("analises/tabela_comparativa.tex").write_text(
     codigo_latex,
     encoding="utf-8"
+
+)
+
+resultados.to_csv(
+    "analises/resultados_consolidados.csv",
+    index=False
 )
 
 # 11. Resumo do processamento
