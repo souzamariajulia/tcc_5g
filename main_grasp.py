@@ -14,7 +14,7 @@ from grasp import (
 )
 
 
-def executar_grasp(caminho_instancia, iteracoes=100, passo=10,
+def executar_grasp(caminho_instancia, iteracoes=150, passo=10,
                    semente=141592, parada_antecipada=False):
     if iteracoes <= 0 or not math.isfinite(passo) or passo <= 0:
         raise ValueError('Verifique o número de iterações e o passo.')
@@ -76,7 +76,7 @@ def main():
         sys.exit('Uso: python main_grasp.py caminho_da_instancia [semente]')
 
     instancia = sys.argv[1]
-    iteracoes = 100
+    iteracoes = 150
     passo = 10
     try:
         semente = int(sys.argv[2]) if len(sys.argv) == 3 else 141592
